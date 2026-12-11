@@ -21,4 +21,4 @@
 |  11 | 23-10-2025  | 08  | Ujian Tengah Seemester  | [Laporan UTS](https://drive.google.com/file/d/1tgmQ5emp4QjqqCw_U2hZ-FVcI-0AOQQS/view?usp=sharing "Laporan UTS") | [Program](https://github.com/hafiubaro/gameshelf) |
 |  12 | 30-10-2025  | 09  | Akses Lokasi dengan GPS di Flutter  | [Laporan 12](https://drive.google.com/file/d/1ordlFafDOz0CWJMr7_3CsseWcJpof0VU/view?usp=sharing) | [Program](https://github.com/hafiubaro/location_flutter) |
 |  13 | 06-11-2025  | 10  | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API  | [Laporan 13](https://drive.google.com/file/d/14WV_jil5c37XWYk9u6BcDRG9sAhVouJw/view?usp=sharing) |[Program](https://github.com/hafiubaro/flutter_crud_api) |
-|  14 | 13-11-2025  | 11  | Ujian Akhir Semester  | - | [Program](https://github.com/hafiubaro/plantpedia) |
+|  14 | 13-11-2025  | 11  | Ujian Akhir Semester  | [Laporan UAS](https://drive.google.com/file/d/1VvuuxCZ2sCSBlvoD6C4do2dh4X5Atet1/view?usp=sharing) | [Program](https://github.com/hafiubaro/plantpedia) |
